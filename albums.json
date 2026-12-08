@@ -1100,7 +1100,7 @@
     },
                 {
         "band":"Defekt Muzgó",
-        "title":"Wszyczy jedziemy...",
+        "title":"Wszyscy jedziemy… ",
         "genre":"Punk Rock",
         "year":"1991",
         "link":"https://open.spotify.com/album/6Sf7B60ZEOuSOHkgFZvoyw?si=QxiPCHJVTryDfC3jI-TBig"
@@ -1516,7 +1516,22 @@
         "genre":"Punk Rock",
         "year":"2026",
         "link":""
+    },
+    {
+        "band":"Defekt Muzgó",
+        "title":"N.U.D.A",
+        "genre":"Punk Rock",
+        "year":"1993",
+        "link":"https://youtu.be/gxzOk5TpxLk?si=wcFlJsjO-qa7UFG0"
+    },
+    {
+        "band":"Defekt Muzgó (i Gośćie)",
+        "title":"Zjednoczona Europa",
+        "genre":"Punk Rock",
+        "year":"1993",
+        "link":"https://youtu.be/iMpNXwynzXg?si=KzuEIlyHhXHK5kdS"
     }
+
 
     
 
